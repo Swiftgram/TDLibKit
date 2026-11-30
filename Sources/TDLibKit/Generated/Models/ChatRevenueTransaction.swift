@@ -3,8 +3,8 @@
 //  tl2swift
 //
 //  Generated automatically. Any changes will be lost!
-//  Based on TDLib 1.8.71-ef2aa9a4
-//  https://github.com/tdlib/td/tree/ef2aa9a4
+//  Based on TDLib 1.8.71-e7ac61dd
+//  https://github.com/tdlib/td/tree/e7ac61dd
 //
 
 import Foundation
