@@ -21,7 +21,7 @@ let package = Package(
             targets: ["TDLibKit"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/Swiftgram/TDLibFramework", .exact("1.8.71-e7ac61dd")),
+        .package(url: "https://github.com/Swiftgram/TDLibFramework", .exact("1.8.71-96f502d3")),
     ],
     targets: [
         .target(
